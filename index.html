@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="kk" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f1eee8">
+  <meta name="description" content="Қазақша әзілдер арқылы сөздердің астарын түсініп, біліміңді тексер.">
+  <title>QALJYÑ | Күл. Түсін. Қазақша сөйле.</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#workspace">Сабаққа өту</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#top" aria-label="QALJYÑ бас бет">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>QALJYÑ<span class="brand-period">.</span></span>
+      </a>
+      <nav class="nav" aria-label="Бөлімдер">
+        <button id="tab-learn" class="active" aria-controls="learn" aria-pressed="true" onclick="openTab('learn')">Сабақтар</button>
+        <button id="tab-quiz" aria-controls="quiz" aria-pressed="false" onclick="openTab('quiz')">Тест</button>
+        <button id="tab-info" aria-controls="info" aria-pressed="false" onclick="openTab('info')">Зерттеу</button>
+      </nav>
+      <button class="iconbtn" id="theme" aria-label="Қараңғы түске ауысу" title="Қараңғы түске ауысу" onclick="toggleTheme()"><span class="theme-icon" aria-hidden="true"></span></button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="hero-intro">
+          <h1 id="hero-title"><span>Күл. Түсін.</span><span>Қазақша сөйле.</span></h1>
+          <p>Қазақша әзілдердің астарын аш. Жаңа сөздерді үйреніп, біліміңді қысқа тестпен тексер.</p>
+          <a class="btn primary start-button" href="#workspace" id="start-link"><span id="start-label">Сабақты бастау</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="ticket-meta" aria-label="Курс туралы">
+          <span>8 сабақ</span><span>8 сұрақ</span><span>A2-B1</span>
+        </div>
+      </div>
+      <figure class="hero-image">
+        <img src="assets/standup-stage.jpg" width="1000" height="1250" fetchpriority="high" alt="Қызыл шымылдық алдындағы микрофон">
+      </figure>
+    </section>
+
+    <section class="sampler" aria-labelledby="sample-title">
+      <div class="sampler-title"><h2 id="sample-title">Бір әзілден бастайық</h2></div>
+      <div class="sampler-body">
+        <blockquote>
+          <p>- Балам, сөзіме құлақ ас!</p>
+          <p>- Қайда асайын? Ілгішке ме?</p>
+        </blockquote>
+        <details class="sample-details">
+          <summary>Әзілдің астарын ашу <span class="sample-plus" aria-hidden="true"></span></summary>
+          <p>«Құлақ асу» - назар аударып тыңдау. Әзілде бала тіркесті тура мағынада түсініп, құлақты ілгішке ілуді елестетеді.</p>
+        </details>
+      </div>
+    </section>
+
+    <div class="workspace" id="workspace" data-ui tabindex="-1">
+      <section class="work-main" aria-labelledby="section-title">
+        <div class="section-title">
+          <h2 id="section-title">Сабақтар</h2>
+          <span class="caption" id="section-caption">8 әзіл</span>
+        </div>
+        <div class="card" id="learn">
+          <div class="meta"><span class="chip">Омоним</span><span>Сабақ 1 / 8</span></div>
+          <h3 class="word">Ат</h3>
+          <blockquote class="joke"><p>- Атың кім?</p><p>- Менің атым жоқ, бірақ велосипедім бар!</p></blockquote>
+          <noscript><p>«Ат» есімді де, жылқыны да білдіреді. Қалған сабақтар мен тестті ашу үшін JavaScript қосыңыз.</p></noscript>
+        </div>
+        <div class="card" id="quiz" hidden></div>
+        <article class="card research" id="info" hidden>
+  <h3 tabindex="-1" data-panel-heading>Қазақша стендап пен юмор тілі</h3>
+  <p>Күнделікті қазақша әзілде сөздің мағынасы көбіне мәнмәтінге байланысты ашылады. Мысалы, «құлақ асу» тіркесі назар аударып тыңдауды білдіреді, ал оны тура мағынада қабылдау әзіл тудырады. Иронияда да мәнмәтін маңызды. Кешіккен адамға «Неткен ерте!» деу айтылған сөз бен меңзелген ойдың айырмасын көрсетеді.</p>
+
+  <h3>Зерттеу сұрағы</h3>
+  <p>Стендап пен күнделікті әзілдегі тілдік тәсілдер қазақ тілін үйренушілерге сөздің мағынасын мәнмәтін арқылы түсіндіруге қалай көмектесе алады?</p>
+
+  <h3>Мақсаты мен міндеттері</h3>
+  <p>Жобаның мақсаты - қазақша әзілдің тілдік тәсілдерін талдау және сол тәсілдер негізінде сөз мағынасын түсіндіретін оқу платформасын әзірлеу.</p>
+  <ul>
+    <li>Сөздің тура және ауыспалы мағыналарын, омонимдер мен тұрақты тіркестерді мысалдар арқылы ажырату.</li>
+    <li>Әзілдің әсерін тудыратын тілдік тәсілді әр оқу карточкасында түсіндіру.</li>
+    <li>Қысқа тест арқылы сөздің мағынасын жаңа мәнмәтінде ажырату дағдысын жаттықтыру.</li>
+    <li>Тіл үйренушілердің қажеттілігін сауалнама арқылы анықтап, прототипті сынақтан өткізу.</li>
+  </ul>
+
+  <h3>Тілдік тәсілдер</h3>
+  <div class="research-grid">
+    <div class="research-item"><b>Омоним</b><p>Дыбысталуы бірдей, мағыналары бөлек сөздер. Мысалы, «ат» есімді де, жылқыны да білдіреді.</p><button onclick="goLesson(0)">«Ат» сабағын ашу</button></div>
+    <div class="research-item"><b>Көпмағыналылық</b><p>Бір сөздің өзара байланысты мағыналары. Мысалы, адамның басы және таудың басы.</p><button onclick="goLesson(1)">«Бас» сабағын ашу</button></div>
+    <div class="research-item"><b>Фразеологизм</b><p>Тұтас мағына беретін тұрақты тіркес. «Құлақ асу» назар аударуды білдіреді.</p><button onclick="goLesson(2)">«Құлақ асу» сабағын ашу</button></div>
+    <div class="research-item"><b>Ирония</b><p>Сөйлеуші тура айтылған сөз арқылы басқа, көбіне қарама-қарсы ойды меңзейді.</p><button onclick="goLesson(5)">«Неткен ерте!» сабағын ашу</button></div>
+    <div class="research-item"><b>Гипербола</b><p>Ойды әсерлі жеткізу үшін шектен тыс әсірелеп айту. Мысалы, «Сені жүз жыл күттім!»</p><button onclick="goLesson(4)">«Жүз жыл күту» сабағын ашу</button></div>
+    <div class="research-item"><b>Ауыспалы мағына</b><p>Сөзді бейнелі мағынада қолдану. «Алтын адам» тіркесінде «алтын» адамды бағалау үшін айтылады.</p><button onclick="goLesson(7)">«Алтын адам» сабағын ашу</button></div>
+  </div>
+
+  <h3>Зерттеу әдістері</h3>
+  <p>Мысалдарды мәнмәтіндік талдау арқылы сөздің қай мағынада қолданылғанын қарастырамыз. Салыстыру әдісі сөздің тура және ауыспалы мағыналары мен әзілдің қалай жасалғанын көрсетуге көмектеседі. Сауалнама мен пайдаланушылық сынақ тіл үйренушілерге қандай түсіндірме қажет екенін анықтау үшін жоспарланған.</p>
+
+  <h3>Платформада қалай үйренеміз?</h3>
+  <div class="steps"><span>Әзілді оқу</span>→<span>Мағынаны болжау</span>→<span>Түсіндірмені ашу</span>→<span>Тест тапсыру</span></div>
+  <p class="caption">Әзілдер осы оқу жобасы үшін құрастырылған. Платформаның тиімділігі пайдаланушылармен сынақ өткізілгеннен кейін бағаланады.</p>
+  <button class="btn primary" onclick="openTab('learn')">Сабаққа оралу →</button>
+</article>
+      </section>
+      <aside class="side" aria-label="Сөздік карта және оқу нәтижелері">
+        <div class="sidecard">
+          <div class="side-heading">
+            <h3>Сөздік карта</h3>
+            <span id="side-count" class="count">8 сабақ</span>
+          </div>
+          <div class="lesson-list" id="lesson-list"></div>
+          <section class="progress-summary" aria-label="Оқу нәтижелері">
+            <div class="progress-row"><span>Меңгерілген сөздер</span><strong id="stat-learn">0/8</strong></div>
+            <progress class="track" id="stat-progress" value="0" max="8" aria-label="Меңгерілген сөздер"></progress>
+            <div class="progress-row"><span>Үздік тест нәтижесі</span><strong id="stat-best">-</strong></div>
+          </section>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <a class="footer-brand" href="#top" aria-label="QALJYÑ бас бет">QALJYÑ<span>.</span></a>
+        <p>Қазақ тілі пәніне арналған оқу жобасы.</p>
+      </div>
+      <a class="footer-link" href="#top">Бет басына <span class="arrow" aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
